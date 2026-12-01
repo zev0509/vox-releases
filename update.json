@@ -1,19 +1,19 @@
 {
-  "version": "1.0.9",
+  "version": "1.0.10",
   "pubdate": "2026-12-01",
-  "notes": "1.0.9 更新：\n1. 修复一键升级失败（not found）：result 接口 GET/POST 不匹配，现已兼容。\n2. 升级链路请重装本版本一次后即可永久正常使用。",
+  "notes": "1.0.10 更新：\n1. 修复打包版试听失败（tts_synth 模块加载问题）。\n2. 试听功能现可正常选用与试听候选音色。",
   "files": {
     "mac": {
-      "url": "https://github.com/zev0509/vox-releases/releases/download/v1.0.9/WhaleVox-Setup-1.0.9.dmg",
-      "sha256": "03787e53b2bdd431b7fc36d328f3bb1ea57c9d21cbecc2f6f85ecdee7b3bd326",
-      "size": 13449646,
-      "name": "WhaleVox-Setup-1.0.9.dmg"
+      "url": "https://github.com/zev0509/vox-releases/releases/download/v1.0.10/WhaleVox-Setup-1.0.10.dmg",
+      "sha256": "96255a1ae94c465ae91a3522c09c32a2ce3e02f085ba874d9aef93e3b2bfd9fa",
+      "size": 13451246,
+      "name": "WhaleVox-Setup-1.0.10.dmg"
     },
     "win": {
-      "url": "https://github.com/zev0509/vox-releases/releases/download/v1.0.9/WhaleVox-Setup-1.0.9.exe",
-      "sha256": "878763ba191b5394a85543c0483493c5bf0783dc075454ffb0b08930709edaed",
-      "size": 10577057,
-      "name": "WhaleVox-Setup-1.0.9.exe"
+      "url": "https://github.com/zev0509/vox-releases/releases/download/v1.0.10/WhaleVox-Setup-1.0.10.exe",
+      "sha256": "f8bc5d66044f96fb282456018a1fccc0957141cd45da3dcd27a2820fd3eef10e",
+      "size": 10571581,
+      "name": "WhaleVox-Setup-1.0.10.exe"
     }
   }
 }
