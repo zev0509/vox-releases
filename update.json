@@ -1,19 +1,19 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "pubdate": "2026-12-01",
-  "notes": "1.0.8 更新：\n1. 新增「选音色」功能：按角色性别/年龄/特征筛选候选音色，可试听后选用。\n2. 改性别/年龄/特征时自动清空已选音色，避免音色与角色不匹配。\n3. 修复 Windows 版配音失败（GUI 子进程 stdio 问题）。\n4. 音色候选同分按名字排序，缓解总是匹配到固定几个音色。",
+  "notes": "1.0.9 更新：\n1. 修复一键升级失败（not found）：result 接口 GET/POST 不匹配，现已兼容。\n2. 升级链路请重装本版本一次后即可永久正常使用。",
   "files": {
     "mac": {
-      "url": "https://github.com/zev0509/vox-releases/releases/download/v1.0.8/WhaleVox-Setup-1.0.8.dmg",
-      "sha256": "5a3b7758b56e8139777d7ce969d8a40dd9b3e7acbc07ba81178c03da8d91a412",
-      "size": 13451528,
-      "name": "WhaleVox-Setup-1.0.8.dmg"
+      "url": "https://github.com/zev0509/vox-releases/releases/download/v1.0.9/WhaleVox-Setup-1.0.9.dmg",
+      "sha256": "03787e53b2bdd431b7fc36d328f3bb1ea57c9d21cbecc2f6f85ecdee7b3bd326",
+      "size": 13449646,
+      "name": "WhaleVox-Setup-1.0.9.dmg"
     },
     "win": {
-      "url": "https://github.com/zev0509/vox-releases/releases/download/v1.0.8/WhaleVox-Setup-1.0.8.exe",
-      "sha256": "af95acf5cc1dc9651f0d117efbb3911fbd6dcc8a9311bd1a1d3a730951f96610",
-      "size": 10575399,
-      "name": "WhaleVox-Setup-1.0.8.exe"
+      "url": "https://github.com/zev0509/vox-releases/releases/download/v1.0.9/WhaleVox-Setup-1.0.9.exe",
+      "sha256": "878763ba191b5394a85543c0483493c5bf0783dc075454ffb0b08930709edaed",
+      "size": 10577057,
+      "name": "WhaleVox-Setup-1.0.9.exe"
     }
   }
 }
